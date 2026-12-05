@@ -1,0 +1,280 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #ffffff;
+    color: #536273;
+    line-height: 1.7;
+}
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: auto;
+    background-color: white;
+    min-height: 100vh;
+}
+
+nav {
+    background-color: #EAF4FC;
+    padding: 15px 35px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 3px solid #F5DCE8;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: #477CA8;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.logo img {
+    width: 60px;
+    height: 60px;
+    object-fit: contain;
+    background-color: white;
+    border-radius: 50%;
+    padding: 3px;
+}
+
+.menu {
+    display: flex;
+    gap: 15px;
+}
+
+.menu a {
+    color: #477CA8;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 8px 16px;
+    border-radius: 20px;
+    transition: 0.3s;
+}
+
+.menu a:hover {
+    background-color: #F5DCE8;
+    color: #477CA8;
+}
+
+header {
+    background-color: white;
+    text-align: center;
+    padding: 55px 30px;
+}
+
+header h1 {
+    color: #477CA8;
+    font-size: 34px;
+    margin-bottom: 20px;
+    text-decoration: underline;
+    text-decoration-color: #F0B6CE;
+    text-underline-offset: 8px;
+}
+
+header p {
+    max-width: 750px;
+    margin: 20px auto;
+    font-size: 17px;
+}
+
+.icon-menu {
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+    margin: 30px auto;
+}
+
+.icon-menu a {
+    text-decoration: none;
+    color: #477CA8;
+    background-color: #FCEAF1;
+    width: 95px;
+    padding: 15px 10px;
+    border-radius: 15px;
+    transition: 0.3s;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.08);
+}
+
+.icon-menu a:hover {
+    background-color: #EAF4FC;
+    transform: translateY(-5px);
+}
+
+.icon-menu span {
+    font-size: 27px;
+}
+
+.icon-menu p {
+    margin: 5px 0 0;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.tombol {
+    display: inline-block;
+    background-color: #91BCE0;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 25px;
+    margin-top: 10px;
+}
+
+.tombol:hover {
+    background-color: #E9AFC8;
+}
+
+section {
+    padding: 40px 35px;
+    text-align: center;
+    background-color: white;
+}
+
+section h2 {
+    color: #477CA8;
+    font-size: 27px;
+    margin-bottom: 18px;
+}
+
+.deskripsi {
+    margin-bottom: 25px;
+}
+
+.gallery {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: stretch;
+    gap: 20px;
+    flex-wrap: nowrap;
+}
+
+.gambar {
+    flex: 1;
+    min-width: 0;
+    background-color: #EAF4FC;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.10);
+}
+
+.gambar img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+    display: block;
+}
+
+.gambar p {
+    padding: 12px;
+    color: #477CA8;
+    font-weight: bold;
+}
+
+.layanan {
+    background-color: white;
+}
+
+.layanan-list {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.kotak {
+    background-color: #FCEAF1;
+    flex: 1;
+    min-width: 200px;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+}
+
+.kotak h3 {
+    color: #477CA8;
+    margin-bottom: 12px;
+}
+
+.kotak a {
+    color: #477CA8;
+}
+
+.daftar-jam {
+    max-width: 500px;
+    margin: auto;
+    background-color: #EAF4FC;
+    padding: 20px;
+    border-left: 5px solid #F0B6CE;
+    border-radius: 10px;
+    text-align: left;
+}
+
+.lokasi {
+    background-color: white;
+}
+
+.lokasi p {
+    max-width: 700px;
+    margin: 10px auto;
+}
+
+footer {
+    background-color: #EAF4FC;
+    color: #477CA8;
+    text-align: center;
+    padding: 20px;
+    margin-top: 20px;
+    border-top: 3px solid #F5DCE8;
+}
+
+@media screen and (max-width: 768px) {
+    .container {
+        width: 100%;
+    }
+
+    nav {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .menu {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 5px;
+    }
+
+    header h1 {
+        font-size: 25px;
+    }
+
+    .icon-menu {
+        gap: 12px;
+    }
+
+    .gallery {
+        flex-wrap: wrap;
+    }
+
+    .gambar {
+        flex: 1 1 100%;
+    }
+
+    .kotak {
+        flex: 1 1 100%;
+    }
+
+    section {
+        padding: 30px 20px;
+    }
+}
